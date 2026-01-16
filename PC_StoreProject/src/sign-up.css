@@ -1,0 +1,44 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url(../pub/fonts/MontserratBlackItalic-owBnV.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'wild chaos';
+    src: url(../pub/fonts/The\ Wild\ Chaos\ Demo\ Version.otf) format('OpenType');
+}
+body{
+    background-image: url(../pub/images/Background.jpg);;
+    justify-items: center;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+label{
+    font-family: 'Montserrat';
+    font-weight: lighter;
+    padding-top: 20px;
+    padding-bottom: 7.5px;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 20px;
+    font-family: 'Montserrat';
+}
+.Box{
+    background-color: white;
+    margin-top: 200px;
+    box-shadow: -10px 5px 10px 1px;
+    padding: 30px;
+    border-radius: 10px;
+}
+input[type="radio"]{
+
+}
