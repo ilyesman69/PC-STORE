@@ -1,0 +1,89 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url(../pub/fonts/MontserratBlackItalic-owBnV.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'wild chaos';
+    src: url(../pub/fonts/The\ Wild\ Chaos\ Demo\ Version.otf) format('OpenType');
+}
+@keyframes BackColor {
+    0%{
+        background-color: orange;
+    }
+    50%{
+        background-color: blue;
+    }
+    100%{
+        background-color: orange;
+    }
+}
+body{
+    animation: BackColor 10s infinite linear;
+    background-color: orange;
+    justify-items: center;
+    
+}
+.input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    padding-right: 90%;
+    transform: scale(1.3);
+    font-family: 'wild chaos';
+}
+label{
+    font-family: 'Montserrat';
+    font-weight: lighter;
+    padding-top: 20px;
+    padding-bottom: 7.5px;
+    font-size: x-large;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'Montserrat';
+    padding-left: 70px;
+    padding-right: 70px;
+}
+.Box{
+    background-color: rgba(255, 255, 255, 0.8);
+    margin-top: 100px;
+    box-shadow: -10px 5px 10px 1px;
+    padding: 100px;
+    border-radius: 10px;
+}
+@keyframes colorsize{
+    0%{
+        background-color: red;
+    }
+    25%{
+        background-color: purple;
+    }
+    50%{
+        background-color: blue;
+    }
+    75%{
+        background-color: purple;
+    }
+    100%{
+        background-color: red;
+    }
+}
+#Signup{
+    transform: scale(1.5);
+    animation: colorsize 5s infinite ease-in-out;
+    background-color: red;
+    margin-top: 20px;
+    font-family: 'wild chaos';
+}
+#SignupTitle{
+    padding-bottom: 40px;
+    transform: scale(1.6);
+    text-decoration: underline;
+}
+input::placeholder{
+    padding: 10px;
+}

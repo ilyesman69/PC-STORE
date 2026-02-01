@@ -1,0 +1,95 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url(../pub/fonts/MontserratBlackItalic-owBnV.ttf) format('truetype');
+}
+@font-face {
+    font-family: 'wild chaos';
+    src: url(../pub/fonts/The\ Wild\ Chaos\ Demo\ Version.otf) format('OpenType');
+}
+@keyframes BackColor {
+    0%{
+        background-color: orange;
+    }
+    50%{
+        background-color: blue;
+    }
+    100%{
+        background-color: orange;
+    }
+}
+body{
+    animation: BackColor 10s infinite linear;
+    background-color: orange;
+    
+}
+img{
+    margin-bottom: 20px;
+    height: 550;
+    width: 550;
+    border-radius: 20px;
+    box-shadow: -10px 5px 10px 1px;
+}
+.images{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+.adr{
+    font-family: 'wild chaos';
+    font-weight: lighter;
+    text-align: center;
+    color: black;
+    font-size: xx-large
+}
+.adress{
+    font-family: 'Montserrat';
+    justify-self: center;
+    text-align: center;
+    font-weight: lighter;
+    color: white;
+    background-color: rgb(255, 0, 0);
+    border-radius: 20px;
+    border-style: solid;
+    text-decoration: underline;
+    margin:50px;
+    padding: 15px 30px;
+    border-color: rgb(0, 0, 0);
+    border-width: 5px;
+}
+#add-ons{
+    font-family: 'wild chaos';
+    font-weight: lighter;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+    font-size: xx-large;
+}
+#menus_bar{
+    font-family: 'Montserrat';
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    list-style: circle;
+    background-color: black;
+    color: whitesmoke;
+    text-decoration: underline;
+    margin: 50px;
+    border-radius: 10px;
+    height: 1rem;
+    align-items: center;
+    padding: 20px;
+    font-size: x-large;
+}
+.Q{
+    font-size: larger;
+    margin: 10px;
+}
+#addons{
+    font-family: 'wild chaos';
+    font-weight: lighter;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-size: xx-large;
+}
